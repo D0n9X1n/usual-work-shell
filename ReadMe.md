@@ -26,6 +26,8 @@ shellcheck setup.sh
 
 The tests use temporary fixtures and fake commands; they do not call real `sudo` or install files. The installer now returns the failed permission/copy command's exit status and prints success only after both commands succeed. It does not roll back a partial copy.
 
+GitHub Actions runs these four tests and both shell checks on pushes, pull requests, and manual dispatch with Ubuntu and Python 3.12. It uses read-only repository permissions and the runner's ShellCheck, with no dependency installation or real privileged installation.
+
 See [CLAUDE.md](CLAUDE.md) for the utility layout, focused checks, and side-effect boundaries.
 
 #### LICENSE
